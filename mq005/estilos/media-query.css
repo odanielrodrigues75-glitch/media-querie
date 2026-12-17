@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+@media screen and (min-width:768px) {
+
+    menu#itens{
+        display: block;
+       
+    }
+main{max-width: 768px;}
+
+     menu > ul > li{display: inline-block;}
+
+    span.material-symbols-outlined{
+        display: none;
+      
+    }
+}

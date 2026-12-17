@@ -16,7 +16,7 @@ span.material-symbols-outlined:hover{color: black;
 background-color: white;
 cursor: pointer;
 }
-header{background-color: rgb(116, 116, 116);}
+header{background-color: gray;}
 
 header > h1 {
     padding: 10px;
