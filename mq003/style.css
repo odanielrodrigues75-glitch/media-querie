@@ -1,0 +1,42 @@
+@charset "UTF-8";
+                    /*configurações padrão*/
+
+            *{
+                margin: 0px;
+                padding: 0px;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            html, body {
+                width: 100vw;
+                height: 100vh;
+                background-color: rgb(0, 64, 255);
+
+            }
+
+            h1 { color: aliceblue;
+            text-shadow: 2px 2px 0px black;
+            padding: 10px;
+            }
+
+        @media screen and (orientation: portrait) {
+                /*dispositivo em pé*/
+
+            body {
+                background-image: url(./imagens-mq002/cev-portrait.jpg);
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: bottom center;
+            }
+                
+        }
+
+        @media screen and (orientation: landscape) {
+                            /*dispositivo deitado*/
+            body {
+                background-image: url(./imagens-mq002/cev-landscape.jpg);
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: bottom center;
+            }
+        }

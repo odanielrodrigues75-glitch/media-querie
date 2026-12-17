@@ -3,5 +3,8 @@
 /*dispositivo em pé*/
 
 body {
-    background-color: brown;
+    background-image: url(../imagens-mq002/cev-portrait.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom center;
 }

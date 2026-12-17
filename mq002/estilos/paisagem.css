@@ -2,5 +2,9 @@
 
 /*dispositivo deitado*/
 body {
-    background-color: chartreuse;
+    background-image: url(../imagens-mq002/cev-landscape.jpg);
+     background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom center;
+
 }
